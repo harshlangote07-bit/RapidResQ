@@ -1,0 +1,46 @@
+{
+  "target": 160,
+  "generated": 53,
+  "failedAttempts": 2,
+  "attempts": 1200,
+  "generatedAt": "2026-11-15T10:39:04.837Z",
+  "distanceCategories": [
+    {
+      "category": "1-2 km",
+      "target": 25,
+      "actual": 0
+    },
+    {
+      "category": "2-5 km",
+      "target": 35,
+      "actual": 5
+    },
+    {
+      "category": "5-8 km",
+      "target": 35,
+      "actual": 9
+    },
+    {
+      "category": "8-12 km",
+      "target": 35,
+      "actual": 14
+    },
+    {
+      "category": "12-16 km",
+      "target": 30,
+      "actual": 25
+    }
+  ],
+  "failures": [
+    {
+      "startNode": "7362259183",
+      "destinationNode": "7271282401",
+      "reason": "No valid route found."
+    },
+    {
+      "startNode": "7247085237",
+      "destinationNode": "2247588420",
+      "reason": "No valid route found."
+    }
+  ]
+}

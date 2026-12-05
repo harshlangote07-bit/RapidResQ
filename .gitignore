@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+backend/data/osm/raw/
+backend/data/osm/processed/
+backend/data/osm/validation_backup/

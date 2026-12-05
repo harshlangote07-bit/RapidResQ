@@ -1,0 +1,4 @@
+node_modules/
+.env
+data/osm/*.osm.pbf
+data/processed/
